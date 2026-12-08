@@ -1,1 +1,94 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ETHIO EXPERTISE</title>
+<style>
+body{margin:0;font-family:Arial;background:#f2f4f8;color:#14213d}
+header,footer{background:#101d36;color:white;padding:22px}
+h1,.gold{color:#d8b85e}
+main{padding:20px}
+.card{background:white;padding:18px;margin:12px 0;border-radius:12px}
+button{background:#d8b85e;color:#101d36;padding:12px;border:0;border-radius:7px;margin:5px;font-weight:bold}
+input,select,textarea{display:block;width:95%;padding:12px;margin:10px 0;border:1px solid #ccc;border-radius:7px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+<h2>✦ ETHIO EXPERTISE</h2>
+<p>Connecting Skills. Creating Opportunities.</p>
+<button onclick="lang()">English / አማርኛ</button>
+</header>
+<main>
+<div class="card">
+<h1 id="title">Your Skills. Your Opportunities.</h1>
+<p id="intro">Connect with qualified professionals across Ethiopia.</p>
+<button onclick="show('services')">Explore Services</button>
+<button onclick="show('register')">Register</button>
+</div>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="card">⚖️ Legal Services</div>
+<div class="card">💻 Technology</div>
+<div class="card">🏗️ Construction</div>
+<div class="card">📊 Business Consultancy</div>
+<div class="card">🎨 Creative Services</div>
+<div class="card">🔧 Other Services</div>
+</section>
+
+<section id="register">
+<h2>Registration</h2>
+<div class="card">
+<select id="role">
+<option>Client</option>
+<option>Professional</option>
+</select>
+<input placeholder="Full Name" required>
+<input placeholder="Phone Number" required>
+<input placeholder="Email">
+<input placeholder="Professional Qualification">
+<button onclick="alert('Demo registration! Backend not connected yet.')">Register</button>
+</div>
+</section>
+
+<section id="request">
+<h2>Request a Service</h2>
+<div class="card">
+<select>
+<option>One Professional</option>
+<option>Multiple Professionals</option>
+</select>
+<textarea placeholder="Describe the service you need"></textarea>
+<button onclick="alert('Demo request! Backend not connected yet.')">Submit Request</button>
+</div>
+</section>
+
+<div class="card">
+<h2>Negotiations & Agreements</h2>
+<p>Negotiate service fees, document agreements and upload signed contracts.</p>
+<h3>Professional Approval</h3>
+<p>Professionals will be verified and approved before activation.</p>
+</div>
+</main>
+<footer>
+<h3>ETHIO EXPERTISE 🇪🇹</h3>
+<p>Connecting Skills. Creating Opportunities.</p>
+</footer>
+<script>
+function show(id){
+document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+let amh=false;
+function lang(){
+amh=!amh;
+document.getElementById('title').textContent=amh?'ክህሎትዎ። እድሎችዎ።':'Your Skills. Your Opportunities.';
+document.getElementById('intro').textContent=amh?'በኢትዮጵያ ውስጥ ደንበኞችን ከባለሙያዎች ጋር እናገናኛለን።':'Connect with qualified professionals across Ethiopia.';
+}
+</script>
+</body>
+</html>
+
